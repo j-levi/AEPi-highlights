@@ -4,7 +4,7 @@ Submitted by: **James Levi Z23677798**
 
 **AEPi Highlights** is a React web application that serves as a community resource board for the Alpha Epsilon Pi fraternity. The app features a grid-style layout displaying 10 unique cards, each representing an important facet of the fraternity, such as Brotherhood, Philanthropy, Leadership, and more. The cards are fully responsive and link to real external resources.
 
-Time spent: **4 hours** in total
+Time spent: **7 hours** in total
 
 ---
 
