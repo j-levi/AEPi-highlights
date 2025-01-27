@@ -1,4 +1,4 @@
-# WEB102 Prework - **AEPi Highlights**
+# WEB102 Project1 - **AEPi Highlights**
 
 Submitted by: **James Levi Z23677798**
 
