@@ -1,0 +1,153 @@
+/* =========================
+   App.css
+   (Revised so EVERYTHING is centered)
+   ========================= */
+
+/* Basic reset & base styling */
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #c7f1f1; /* Light teal background */
+  box-sizing: border-box;
+}
+
+/* The outer container for the entire app */
+.App {
+  /* Center within the browser */
+  max-width: 1200px; 
+  margin: 0 auto;
+  text-align: center; 
+  min-height: 100vh; 
+  padding-bottom: 40px;
+}
+
+/* Hero (top image) container */
+.HeroContainer {
+  width: 100%;
+  display: flex;            /* use flex to center the hero image horizontally */
+  justify-content: center;
+  margin: 0 auto;           /* ensure container itself is centered if narrower than screen */
+  background-color: #def;   /* fallback color if image fails to load */
+}
+.HeroImage {
+  display: block;
+  max-width: 1200px;        /* so it doesn't blow out on large screens */
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+/* Main Title & SubTitle */
+.MainTitle {
+  margin-top: 20px;
+  font-size: 2.2rem;
+  color: #333;
+}
+.SubTitle {
+  color: #555;
+  margin-bottom: 10px;
+}
+.IntroText {
+  max-width: 800px; 
+  margin: 0 auto 30px auto;
+  color: #333;
+  line-height: 1.4em;
+  text-align: center;
+}
+
+/* Grid container for the cards */
+.GridContainer {
+  width: 100%;
+  margin-top: 20px;
+  text-align: center; /* ensure the heading is centered */
+}
+.GridTitle {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* 
+   The card grid:
+   - flex-based for easy horizontal centering
+   - wraps on smaller screens (mobile-friendly)
+*/
+.CardGrid {
+  display: flex;
+  flex-wrap: wrap;       /* allow cards to wrap on smaller screens */
+  justify-content: center; /* center all cards horizontally */
+  gap: 20px;             /* spacing between cards */
+  max-width: 1200px;     /* don’t let the grid grow too wide */
+  margin: 0 auto;        /* center the entire grid container */
+  padding: 0 20px;       /* optional side padding for smaller screens */
+  box-sizing: border-box;
+}
+
+/* Individual card styling */
+.Card {
+  background: #fff;
+  width: 300px;        /* fixed width so images align uniformly */
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* center content inside the card */
+  transition: transform 0.2s ease-in-out;
+}
+.Card:hover {
+  transform: scale(1.02);
+}
+
+/* Card image forced to 300×200 */
+.CardImageContainer {
+  width: 300px;
+  height: 200px;
+  overflow: hidden;
+}
+.CardImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* fill container while keeping aspect ratio */
+  display: block;
+}
+
+/* Card textual content */
+.CardContent {
+  padding: 16px;
+  text-align: center;
+}
+.CardTitle {
+  margin: 0;
+  margin-bottom: 4px;
+  font-size: 1.3rem;
+  color: #222;
+}
+.CardSubtitle {
+  margin: 0;
+  margin-bottom: 10px;
+  font-weight: normal;
+  color: #666;
+}
+.CardDescription {
+  font-size: 0.95rem;
+  color: #444;
+  margin-bottom: 16px;
+  line-height: 1.3em;
+}
+
+/* Button (link) on each card */
+.CardButton {
+  display: inline-block;
+  text-decoration: none;
+  background: #f44336; /* red */
+  color: white;
+  padding: 10px 16px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 0.95rem;
+}
+.CardButton:hover {
+  background: #d7382e;
+}

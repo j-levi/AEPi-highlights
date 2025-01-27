@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh; 
+}
+
+th {
+  width: 120px;
+  padding-top:25px;
+  padding-bottom:30px;
+}
+
+td {
+  padding: 5px;
+}
+
+.time {
+  height: 40px;
+}
+
+.Event {
+  width: 100px;
+}
+
+.Event h6, h5 {
+  line-height: 0px;
+  align-content: center;
+}
+
+.pink {
+  background: pink;
+}
+
+.yellow {
+  background: yellow;
+}
+
+.blue {
+  background:blue;
+}
+
+.lightBlue{
+  background: lightskyblue;
+}
+
+.green {
+  background: lightgreen;
+} 
+
+.orange{
+  background-color: lightsalmon;
+}
+
+.grey{
+  background-color: lightgrey;
+}
+
+.Grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr); /* Exactly 3 columns */
+  gap: 1frpx; /* Spacing between cards */
+  padding: 16px; /* Padding around the grid */
+}
+
+.Card{
+  padding: 16px;
+  margin: 0;
+  border-radius: 20px;
+}
+
+
+.bigContainer{
+  background-color:rgb(184, 234, 234);
+}
